@@ -1,0 +1,16 @@
+# Node / dev
+node_modules/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+
+# VSCode
+.vscode/
+
+# Logs
+npm-debug.log*
